@@ -61,11 +61,11 @@ Our code of conduct is [Contributor Covenant](CODE_OF_CONDUCT.md). All contribut
 - Savannah Campbell (@savcampbell)
 - Smithsonian National Museum of African American History and Culture (@NMAAHC)
 
-Last updated on 2026-04-08.
+Last updated on 2026-12-15.
 
 ## Copyright, License and Disclaimer
 
-Copyright (c) 2014–2026 AMIA Open Source
+Copyright (c) 2014–2027 AMIA Open Source
 
 The formulae are released under a [MIT License](LICENSE).
 
