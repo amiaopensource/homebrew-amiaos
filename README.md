@@ -61,11 +61,11 @@ Our code of conduct is [Contributor Covenant](CODE_OF_CONDUCT.md). All contribut
 - Savannah Campbell (@savcampbell)
 - Smithsonian National Museum of African American History and Culture (@NMAAHC)
 
-Last updated on 2026-04-08.
+Last updated on 2026-12-15.
 
 ## Copyright, License and Disclaimer
 
-Copyright (c) 2014–2026 AMIA Open Source
+Copyright (c) 2014–2027 AMIA Open Source
 
 The formulae are released under a [MIT License](LICENSE).
 
@@ -78,7 +78,7 @@ The formulae are provided “as is” without warranty or support of any kind.
 These projects are no longer developed nor maintained. Yet please feel free to reactivate them, if you are interested in!
 
 - **digibase** — Uses MySQL to create a database which tracks tapes through a digitization workflow, designed to work with vrecord and [mediamicroservices](https://github.com/mediamicroservices).
-- **ffmpegdecklink** — A static build of FFmpeg with Decklink. It was used by vrecord until 2025.
+- **ffmpegdecklink** — A static build of FFmpeg with Decklink. It was used by vrecord until 2025. You can use [ffmpeg-ma](https://github.com/MediaArea/homebrew-mediaarea), provided by [MediaArea](https://mediaarea.net).
 - **lenticular** — Digital restoration of lenticular colours from greyscale digitisations.
 - **mpv** — A cross platform media player (forked from https://github.com/mpv-player/mpv)
 
